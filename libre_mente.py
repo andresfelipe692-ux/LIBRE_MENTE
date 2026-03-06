@@ -1,6 +1,8 @@
 # Proyecto: Libre Mente
 # Programa interactivo en Python para prevenir adicciones juveniles
 # Con base de datos SQLite
+#esto es un cambio de prueba en la rama feature
+
 
 import sqlite3
 import os
